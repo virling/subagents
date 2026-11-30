@@ -1,7 +1,7 @@
 {
   "name": "@virling/subagents",
   "version": "0.3.2",
-  "description": "Review what Claude Code subagents did in a session and flag repeated or wasted work",
+  "description": "Claude Code subagents report: what each did, time, tokens, cost and approval waits",
   "type": "module",
   "bin": {
     "subagents": "bin/subagents.js"
@@ -18,7 +18,11 @@
     "subagents",
     "ai-agents",
     "transcripts",
-    "cli"
+    "cli",
+    "claude",
+    "anthropic",
+    "cost",
+    "tokens"
   ],
   "files": [
     "bin",
