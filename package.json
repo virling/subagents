@@ -1,6 +1,6 @@
 {
   "name": "@virling/subagents",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Claude Code subagents report: what each did, time, tokens, cost and approval waits",
   "type": "module",
   "bin": {
